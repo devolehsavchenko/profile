@@ -6,13 +6,13 @@
 ### 👋 About Me
 
 - 💻 Over 10 years of software engineering experience
-- 🛠️ Skilled in C, Assembly, and Python
+- 🛠️ Skilled in C, Python, and several Assembly languages
 - ⚡ Specialist in code optimization and performance tuning
-- 🤖 Focus: accelerating kernels and software Machine Learning & AI on specialized hardware (ASICs, NPUs)
+- 🤖 Focus on accelerating ML & AI kernels and software for specialized hardware (ASICs, NPUs)
 
 ### 🧠 Current Interests
 
-- Machine Learning algorithms and deployment
+- Machine Learning algorithms and their deployment
 - Hardware-aware AI acceleration (ASICs, NPUs)
 - Efficient deep learning for edge devices
 
