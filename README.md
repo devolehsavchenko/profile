@@ -1,7 +1,5 @@
 # Oleh Savchenko
-
 **Software Engineer | AI & ML Optimization Enthusiast**
-
 ---
 
 ### 👋 About Me
@@ -26,5 +24,3 @@
 - dev.olehsavchenko@gmail.com
 - [GitHub](https://github.com/devolehsavchenko)
 - Open to collaboration and new projects!
-
----
