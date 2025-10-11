@@ -28,8 +28,7 @@
 - Open to collaboration and new projects!
 
 ---
-markdown
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=devolehsavchenko&layout=compact)](https://github.com/devolehsavchenko/github-readme-stats)
 <p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devolehsavchenko&layout=compact" alt="Oleh's Top Langs">
   <img src="https://github-readme-stats.vercel.app/api?username=devolehsavchenko&show_icons=true&hide_title=true&count_private=true" alt="Oleh's GitHub stats">
 </p>
