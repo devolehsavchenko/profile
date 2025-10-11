@@ -28,7 +28,3 @@
 - Open to collaboration and new projects!
 
 ---
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devolehsavchenko" alt="Oleh's Top Langs">
-  <img src="https://github-readme-stats.vercel.app/api?username=devolehsavchenko&show_icons=true&hide_title=true&count_private=true" alt="Oleh's GitHub stats">
-</p>
